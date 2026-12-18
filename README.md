@@ -5,7 +5,7 @@
 **University Roll Number:** 202401100400010  
 **Forked Repository:** https://github.com/abikthakur/SSED-ESE-Set-B  
 **Instructor Repository:** https://github.com/atindeRR/SSED-ESE-Set-B  
-**Pull Request URL:** _Pending creation (will be updated immediately after PR creation)_
+**Pull Request URL:** https://github.com/atindeRR/SSED-ESE-Set-B/pull/140
 
 ---
 
@@ -296,4 +296,4 @@ kubectl get events -n food-ordering --sort-by=.lastTimestamp
 - [x] `16-backend-health.png` through `22-actuator-prometheus.png` — Frontend UI, menu, demo orders, `/health`, `/api/menu`, `/actuator/prometheus`
 - [x] `23-prometheus-target-up.png` through `26-promql-server-errors.png` — Prometheus targets UP & all 3 PromQL queries
 - [x] `27-grafana-data-source.png` through `35-grafana-alert-demonstration.png` — Grafana datasource, 4-panel dashboard, alert rule config, evaluation & simulation demonstration
-- [ ] `36-github-repository.png` through `39-github-pr-description.png` — Captured after final push and Pull Request creation
+- [x] `36-github-repository.png` through `39-github-pr-description.png` — Forked repository, commit history, and Pull Request #140 (`https://github.com/atindeRR/SSED-ESE-Set-B/pull/140`)
