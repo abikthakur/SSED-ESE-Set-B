@@ -2,7 +2,8 @@
 
 **Examination:** SSED (AI316B) End Semester Examination — Set B  
 **Student Name:** Abik Thakur  
-**University Roll Number:** 202401100400010  
+**Registration Number:** 202401100400010  
+**University Roll Number:** 2400291530010  
 **Forked Repository:** https://github.com/abikthakur/SSED-ESE-Set-B  
 **Instructor Repository:** https://github.com/atindeRR/SSED-ESE-Set-B  
 **Pull Request URL:** https://github.com/atindeRR/SSED-ESE-Set-B/pull/140
